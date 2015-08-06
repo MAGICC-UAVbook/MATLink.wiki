@@ -13,14 +13,18 @@ Get the 4.7 compiler and set it as the default.
     sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.7 40 --slave /usr/bin/g++ g++ /usr/bin/g++-4.7 
     sudo update-alternatives --config gcc
 
-Next you need to tell the compiler where the matlab libraries are.
+Next you need to tell the compiler where the matlab libraries are.  Make sure the location of your matlab file are the same as below. If not, they should be similar.
 
     cd ~/
     echo "export MATLAB_ROOT=/usr/local/MATLAB/R2015a" >> .bashrc
     echo "export CXXFLAGES=\"\$CXXFLAGS -fPIC\"" >> .bashrc
     source .bashrc
 
+You will also need to get the boost libraries for serial communication. 
+
+    sudo apt-get install libboost-all-dev
+
 Use qtcreator to open the project
 
     cd ~/uavbook/MATLink
-    atcreator CMakeList.txt
+    qtcreator CMakeList.txt
