@@ -26,7 +26,7 @@ Make sure to checkout the branch that you want to use. For chapter 6 code:
 
     git checkout chapter6
 
-Use qtcreator to open the project
+Use qtcreator to open the project and build it
 
     cd ~/uavbook/MATLink
     qtcreator CMakeList.txt
